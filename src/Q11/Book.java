@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package Q11;
 
 public class Book implements Readable, Writable {
@@ -13,3 +14,22 @@ public class Book implements Readable, Writable {
     }
 
 }
+=======
+
+package Q11;
+
+public class Book {
+
+    String title;
+    String author;
+    int year;
+
+    @Override
+    public String toString() {
+
+        return "Book Title: " + title
+                + ", Author: " + author
+                + ", Year: " + year;
+    }
+}
+>>>>>>> fd53bf4670876fce6eb63ebbf2a98641a75778ac
