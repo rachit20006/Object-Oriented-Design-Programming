@@ -1,0 +1,26 @@
+package Workshop3;
+
+public final class Name {
+	private final String firstName;
+	private final String lastName;
+	
+	public Name(String firstName, String lastName) {
+		this.firstName = firstName;
+		this.lastName = lastName;
+		
+	}
+	
+	public String getfirstName() {
+		return firstName;
+		
+	}
+	
+	public String getlastName() {
+		return lastName;
+	}
+	@Override
+	public String toString() {
+		return firstName + " " + lastName;
+	}
+
+} 
